@@ -114,14 +114,14 @@
 
 ## Featured Projects
 
-| Project | Domain | Highlights |
+| Project | Category | Highlights |
 | :--- | :--- | :--- |
-| [**Cars24 Sales Insights**](https://github.com/MoonmoonSamal/Cars24) | Automotive | Advanced SQL analysis uncovering pricing & inventory trends (`SQL`) |
-| [**Customer Purchase Behavior**](https://github.com/MoonmoonSamal/Customer_Purchase_Behavior_Analysis) | Retail / E-Commerce | End-to-end segmentation & buying insights (`SQL` · `Python` · `Power BI`) |
-| [**Meesho Order & Financial Analysis**](https://github.com/MoonmoonSamal/Meesho_Order_Financial_Analysis) | E-Commerce Finance | Revenue, order volume & margin diagnostics (`Python` · `Pandas` · `NumPy`) |
-| [**Customer Churn Rate**](https://github.com/MoonmoonSamal/Customer_Churn_Rate) | Retention | Identifying attrition drivers & retention levers (`Python` · `EDA`) |
-| [**Term Deposit Subscription**](https://github.com/MoonmoonSamal/Term_Deposit_Subscription) | Banking / ML | Predictive modeling for client subscription outcomes (`Python` · `ML`) |
-| [**IMDb Web Scraping**](https://github.com/MoonmoonSamal/IMDB_Web-Scrapping) | Data Acquisition | Automated scraping & structured dataset creation (`Python` · `Jupyter`) |
+| [**Term Deposit Subscription**](https://github.com/MoonmoonSamal/Term_Deposit_Subscription) | Machine Learning | Predictive modeling for client subscription outcomes (`Python` · `ML`) |
+| [**Customer Churn Rate**](https://github.com/MoonmoonSamal/Customer_Churn_Rate) | ML / Retention Analytics | Identifying attrition drivers &amp; retention levers (`Python` · `EDA`) |
+| [**IMDb Web Scraping**](https://github.com/MoonmoonSamal/IMDB_Web-Scrapping) | Web Scraping | Automated scraping &amp; structured dataset creation (`Python` · `Jupyter`) |
+| [**Customer Purchase Behavior**](https://github.com/MoonmoonSamal/Customer_Purchase_Behavior_Analysis) | End-to-End Analytics | Full-stack customer segmentation &amp; buying insights (`SQL` · `Python` · `Power BI`) |
+| [**Meesho Order & Financial Analysis**](https://github.com/MoonmoonSamal/Meesho_Order_Financial_Analysis) | Financial Analytics | Revenue, order volume &amp; margin diagnostics (`Python` · `Pandas` · `NumPy`) |
+| [**Cars24 Sales Insights**](https://github.com/MoonmoonSamal/Cars24) | SQL Analytics | Advanced SQL analysis uncovering pricing &amp; inventory trends (`SQL`) |
 
 ---
 
